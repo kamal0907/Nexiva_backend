@@ -1,0 +1,20 @@
+{
+  "name": "project_management",
+  "version": "1.0.0",
+  "description": "Backend of the project management platform",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "API",
+    "backend",
+    "database"
+  ],
+  "author": "kamal saini",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
